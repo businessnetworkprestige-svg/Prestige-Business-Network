@@ -1,0 +1,107 @@
+<!-- MENU (LOGGED OUT) - To be inserted in index.html after splash screen -->
+<!-- Add this div after the splash screen div and before the register screen -->
+
+<div class="screen" id="menu">
+  <div class="status-bar">
+    <span>9:41</span>
+    <span>PBN</span>
+    <span>📶 📡 🔋</span>
+  </div>
+  
+  <div class="app-header">
+    <div class="header-inner">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==" alt="PBN" class="header-logo" style="height: 28px; opacity: 0;">
+      <div class="header-title">PRESTIGE BUSINESS</div>
+      <button class="header-icon" onclick="showScreen('splash')"><i class="ti ti-x"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-content">
+    <!-- HERO SECTION -->
+    <div class="hero-section">
+      <h1>Welcome</h1>
+      <p>Connect with a network of elite businesses</p>
+    </div>
+
+    <!-- MAIN MENU TABS -->
+    <div class="menu-tabs">
+      <button class="menu-tab active" onclick="showScreen('splash')">
+        <i class="ti ti-home"></i>
+        <span>Home</span>
+      </button>
+      <button class="menu-tab" onclick="alert('Member Directory')">
+        <i class="ti ti-users"></i>
+        <span>Directory</span>
+      </button>
+      <button class="menu-tab" onclick="alert('Business Feed')">
+        <i class="ti ti-news"></i>
+        <span>Business Feed</span>
+      </button>
+      <button class="menu-tab" onclick="alert('Contact Us')">
+        <i class="ti ti-mail"></i>
+        <span>Contact</span>
+      </button>
+    </div>
+
+    <!-- FEATURED SECTION -->
+    <div class="featured-section">
+      <h2>Get Started</h2>
+      <div class="featured-items">
+        <div class="featured-card">
+          <div class="card-icon">👥</div>
+          <h3>Join Network</h3>
+          <p>Register your business and connect with industry leaders</p>
+          <button class="cta-btn primary" onclick="showScreen('register')">Register Business</button>
+        </div>
+        
+        <div class="featured-card">
+          <div class="card-icon">🔐</div>
+          <h3>Have Account?</h3>
+          <p>Log in to access your member dashboard and network</p>
+          <button class="cta-btn secondary" onclick="showScreen('login')">Login</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHARE/REFERRAL SECTION -->
+    <div class="featured-section">
+      <h2>Share & Earn</h2>
+      <div class="featured-card" style="background: linear-gradient(135deg, rgba(74,143,212,0.2) 0%, rgba(50,100,180,0.15) 100%); border-color: rgba(74,143,212,0.4);">
+        <div class="card-icon">📤</div>
+        <h3>Invite Friends</h3>
+        <p>Share PBN with your network and grow your professional connections</p>
+        <button class="cta-btn primary" onclick="SocialSharing.shareApp()">Share Now</button>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="quick-links">
+      <a href="#" onclick="event.preventDefault(); alert('Privacy Policy')">Privacy Policy</a>
+      <a href="#" onclick="event.preventDefault(); alert('Terms & Conditions')">Terms & Conditions</a>
+    </div>
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <div class="bottom-nav">
+    <button class="nav-btn active" onclick="showScreen('menu')">
+      <i class="ti ti-home"></i>
+      <span>HOME</span>
+    </button>
+    <button class="nav-btn" onclick="alert('Members Directory')">
+      <i class="ti ti-users"></i>
+      <span>MEMBERS</span>
+    </button>
+    <button class="nav-btn" onclick="alert('Business Updates')">
+      <i class="ti ti-news"></i>
+      <span>UPDATES</span>
+    </button>
+    <button class="nav-btn" onclick="alert('Notifications')">
+      <i class="ti ti-bell"></i>
+      <span>ALERTS</span>
+    </button>
+    <button class="nav-btn" onclick="showScreen('splash')">
+      <i class="ti ti-menu"></i>
+      <span>MORE</span>
+    </button>
+  </div>
+</div>

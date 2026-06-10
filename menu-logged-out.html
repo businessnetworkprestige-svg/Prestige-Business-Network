@@ -1,0 +1,510 @@
+<!-- Prestige Business Network - Logged Out Main Menu -->
+<div class="menu-screen screen active">
+  <!-- STATUS BAR -->
+  <div class="status-bar">
+    <span>9:41</span>
+    <span>PBN</span>
+    <span>📶 📡 🔋</span>
+  </div>
+
+  <!-- HEADER -->
+  <div class="app-header">
+    <div class="header-inner">
+      <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/01/cropped-PBN_Icon_Ch.png" alt="PBN" class="header-logo">
+      <div class="header-title">PRESTIGE BUSINESS NETWORK</div>
+      <button class="header-icon">⋯</button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="menu-content">
+    <!-- HERO SECTION WITH CAROUSEL -->
+    <div class="hero-section">
+      <div class="carousel-container">
+        <div class="carousel-slides">
+          <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/01/0_3.png" alt="Network" class="carousel-image active">
+          <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/01/0_1.png" alt="Connect" class="carousel-image">
+          <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/01/0_2.png" alt="Grow" class="carousel-image">
+        </div>
+        <div class="carousel-overlay"></div>
+        <div class="carousel-content">
+          <h1>Welcome to PBN</h1>
+          <p>Connect with elite businesses worldwide</p>
+        </div>
+        <div class="carousel-dots">
+          <span class="dot active" onclick="carouselGo(0)"></span>
+          <span class="dot" onclick="carouselGo(1)"></span>
+          <span class="dot" onclick="carouselGo(2)"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN MENU TABS -->
+    <div class="menu-tabs">
+      <a href="#home" class="menu-tab active">
+        <i class="ti ti-home"></i>
+        <span>Home</span>
+      </a>
+      <a href="#directory" class="menu-tab">
+        <i class="ti ti-users"></i>
+        <span>Directory</span>
+      </a>
+      <a href="#business-feed" class="menu-tab">
+        <i class="ti ti-news"></i>
+        <span>Business Feed</span>
+      </a>
+      <a href="#contact" class="menu-tab">
+        <i class="ti ti-mail"></i>
+        <span>Contact Us</span>
+      </a>
+    </div>
+
+    <!-- FEATURED SECTION -->
+    <div class="featured-section">
+      <h2>Key Features</h2>
+      <div class="featured-items">
+        <div class="featured-card with-image">
+          <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/04/001.png" alt="Directory" class="feature-image">
+          <div class="card-content">
+            <h3>Member Directory</h3>
+            <p>Browse and connect with thousands of business professionals</p>
+          </div>
+        </div>
+        
+        <div class="featured-card with-image">
+          <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/04/002.png" alt="Feed" class="feature-image">
+          <div class="card-content">
+            <h3>Business Feed</h3>
+            <p>Share updates and stay informed about network activity</p>
+          </div>
+        </div>
+        
+        <div class="featured-card with-image">
+          <img src="https://prestigebusinessnetwork.com/wp-content/uploads/2026/04/003.png" alt="Network" class="feature-image">
+          <div class="card-content">
+            <h3>Grow Your Network</h3>
+            <p>Build meaningful professional relationships and opportunities</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA SECTION -->
+    <div class="cta-section">
+      <h2>Ready to Join?</h2>
+      <div class="cta-buttons">
+        <button class="cta-btn primary" onclick="Navigation.show('login')">Join Network</button>
+        <button class="cta-btn secondary" onclick="Navigation.show('login')">Have Account? Login</button>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="quick-links">
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms & Conditions</a>
+    </div>
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <div class="bottom-nav">
+    <button class="nav-btn active">
+      <i class="ti ti-home"></i>
+      <span>HOME</span>
+    </button>
+    <button class="nav-btn">
+      <i class="ti ti-users"></i>
+      <span>MEMBERS</span>
+    </button>
+    <button class="nav-btn">
+      <i class="ti ti-news"></i>
+      <span>UPDATES</span>
+    </button>
+    <button class="nav-btn">
+      <i class="ti ti-bell"></i>
+      <span>ALERTS</span>
+    </button>
+    <button class="nav-btn">
+      <i class="ti ti-menu"></i>
+      <span>MORE</span>
+    </button>
+  </div>
+</div>
+
+<style>
+/* ── MENU SCREEN ── */
+.menu-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 16px;
+  padding-bottom: 60px;
+}
+
+/* ── HERO SECTION WITH CAROUSEL ── */
+.hero-section {
+  margin-bottom: 28px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background: #0a1428;
+}
+
+.carousel-slides {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.carousel-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.carousel-image.active {
+  opacity: 1;
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(10,20,50,0.7) 0%, rgba(20,40,80,0.5) 100%);
+  z-index: 1;
+}
+
+.carousel-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 2;
+  color: #fff;
+  padding: 20px;
+}
+
+.carousel-content h1 {
+  font-size: 26px;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.carousel-content p {
+  font-size: 12px;
+  color: #c8dff5;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+
+.carousel-dots {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #4a8fd4;
+  width: 20px;
+  border-radius: 4px;
+}
+
+/* ── FEATURED CARDS WITH IMAGES ── */
+.featured-card.with-image {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  background: transparent;
+  border: none;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.feature-image {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 12px;
+  background: linear-gradient(135deg, rgba(10,30,70,0.8) 0%, rgba(15,40,90,0.6) 100%);
+  border: 1px solid rgba(74,143,212,0.3);
+}
+
+.card-content h3 {
+  color: #4a8fd4;
+  font-size: 12px;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.card-content p {
+  color: #7a9fb8;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+/* ── CTA SECTION ── */
+.cta-section {
+  background: linear-gradient(135deg, rgba(30,100,180,0.15) 0%, rgba(20,60,120,0.1) 100%);
+  border: 1px solid rgba(74,143,212,0.25);
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cta-section h2 {
+  color: #c8dff5;
+  font-size: 13px;
+  font-family: 'Cinzel', serif;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ── HERO SECTION OLD STYLING (kept for compatibility) ── */
+.hero-section h1 {
+  color: #c8dff5;
+  font-size: 28px;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.hero-section p {
+  color: #7a9fb8;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+/* ── MAIN MENU TABS ── */
+.menu-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.menu-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 12px;
+  background: linear-gradient(135deg, rgba(30,80,160,0.2) 0%, rgba(20,50,100,0.15) 100%);
+  border: 1px solid rgba(74,143,212,0.3);
+  border-radius: 8px;
+  color: #7a9fb8;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.menu-tab i {
+  font-size: 24px;
+  color: #4a8fd4;
+}
+
+.menu-tab span {
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  font-family: 'Raleway', sans-serif;
+}
+
+.menu-tab:hover,
+.menu-tab.active {
+  background: linear-gradient(135deg, rgba(74,143,212,0.3) 0%, rgba(50,100,180,0.2) 100%);
+  border-color: rgba(74,143,212,0.6);
+  color: #c8dff5;
+  transform: translateY(-2px);
+}
+
+.menu-tab.active i {
+  filter: drop-shadow(0 0 6px rgba(74,143,212,0.6));
+}
+
+/* ── FEATURED SECTION ── */
+.featured-section {
+  margin-bottom: 32px;
+}
+
+.featured-section h2 {
+  color: #c8dff5;
+  font-size: 14px;
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.featured-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.featured-card {
+  padding: 16px;
+  background: linear-gradient(135deg, rgba(10,30,70,0.6) 0%, rgba(15,40,90,0.4) 100%);
+  border: 1px solid rgba(74,143,212,0.2);
+  border-radius: 8px;
+}
+
+.card-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.featured-card h3 {
+  color: #4a8fd4;
+  font-size: 13px;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.featured-card p {
+  color: #7a9fb8;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+/* ── CTA BUTTONS ── */
+.cta-btn {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+}
+
+.cta-btn.primary {
+  background: linear-gradient(135deg, #4a8fd4 0%, #2a5fa0 100%);
+  color: #fff;
+  border: 1px solid rgba(74,143,212,0.5);
+}
+
+.cta-btn.primary:active {
+  background: linear-gradient(135deg, #3a7fc4 0%, #1a4f90 100%);
+  transform: translateY(1px);
+}
+
+.cta-btn.secondary {
+  background: transparent;
+  color: #4a8fd4;
+  border: 1px solid rgba(74,143,212,0.4);
+}
+
+.cta-btn.secondary:active {
+  background: rgba(74,143,212,0.1);
+  border-color: rgba(74,143,212,0.6);
+}
+
+/* ── QUICK LINKS ── */
+.quick-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding: 16px 0;
+  border-top: 1px solid rgba(30,80,160,0.2);
+}
+
+.quick-links a {
+  color: #4a8fd4;
+  font-size: 10px;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+
+.quick-links a:active {
+  color: #c8dff5;
+}
+
+/* ── SCROLLBAR STYLING ── */
+.menu-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.menu-content::-webkit-scrollbar-track {
+  background: rgba(30,80,160,0.1);
+}
+
+.menu-content::-webkit-scrollbar-thumb {
+  background: rgba(74,143,212,0.3);
+  border-radius: 2px;
+}
+
+.menu-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(74,143,212,0.5);
+}
+
+/* ── RESPONSIVE ── */
+@media (min-width: 380px) {
+  .menu-tabs {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+
+  .featured-items {
+    flex-direction: row;
+  }
+
+  .featured-card {
+    flex: 1;
+  }
+}
+</style>
